@@ -1,0 +1,6 @@
+{
+  "name": "Trợ lý Tra cứu & Cảnh báo Tương tác Thuốc",
+  "description": "Công cụ hỗ trợ sinh viên Dược tra cứu, phân loại mức độ nghiêm trọng và phân tích cơ chế tương tác thuốc lâm sàng.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
